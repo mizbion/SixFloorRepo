@@ -1,0 +1,1507 @@
+{
+ "meta": {
+  "version": 1,
+  "aipotExam": "2027-05-08",
+  "aipotRetake": "2027-07-10",
+  "sqldExam": "2027-08 (공고 전)",
+  "holidays": {
+   "2027-05-05": "어린이날",
+   "2027-05-13": "부처님오신날",
+   "2027-08-16": "광복절 대체공휴일"
+  },
+  "mockSets": {
+   "2027-04-13": "M1",
+   "2027-04-16": "M2",
+   "2027-04-20": "M3",
+   "2027-04-23": "R1",
+   "2027-04-27": "R2",
+   "2027-04-29": "R3",
+   "2027-04-30": "N1",
+   "2027-05-03": "N2",
+   "2027-05-04": "PA",
+   "2027-05-06": "PB"
+  }
+ },
+ "days": [
+  {
+   "date": "2027-03-03",
+   "yo": "수",
+   "phase": "AI-POT",
+   "morning": [
+    "C1-01",
+    "C1-02",
+    "C1-03",
+    "C1-09"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-03-04",
+   "yo": "목",
+   "phase": "AI-POT",
+   "morning": [
+    "C1-04",
+    "C1-05",
+    "C1-06",
+    "C1-10"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-03-05",
+   "yo": "금",
+   "phase": "AI-POT",
+   "morning": [
+    "C1-07",
+    "C1-08",
+    "C1-11"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-03-08",
+   "yo": "월",
+   "phase": "AI-POT",
+   "morning": [
+    "C2-01",
+    "C2-02",
+    "C2-15"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-03-09",
+   "yo": "화",
+   "phase": "AI-POT",
+   "morning": [
+    "C2-03",
+    "C2-04",
+    "C2-16"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-03-10",
+   "yo": "수",
+   "phase": "AI-POT",
+   "morning": [
+    "C2-05",
+    "C2-06",
+    "C2-17"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-03-11",
+   "yo": "목",
+   "phase": "AI-POT",
+   "morning": [
+    "C2-07",
+    "C2-08",
+    "C2-18"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-03-12",
+   "yo": "금",
+   "phase": "AI-POT",
+   "morning": [
+    "C2-09",
+    "C2-10",
+    "C2-19"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-03-15",
+   "yo": "월",
+   "phase": "AI-POT",
+   "morning": [
+    "C2-11",
+    "C2-12",
+    "C2-20"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-03-16",
+   "yo": "화",
+   "phase": "AI-POT",
+   "morning": [
+    "C2-13",
+    "C2-14",
+    "C2-21"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-03-17",
+   "yo": "수",
+   "phase": "AI-POT",
+   "morning": [
+    "C3-01",
+    "C3-02",
+    "C3-21"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-03-18",
+   "yo": "목",
+   "phase": "AI-POT",
+   "morning": [
+    "C3-03",
+    "C3-04",
+    "C3-22"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-03-19",
+   "yo": "금",
+   "phase": "AI-POT",
+   "morning": [
+    "C3-05",
+    "C3-06",
+    "C3-23"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-03-22",
+   "yo": "월",
+   "phase": "AI-POT",
+   "morning": [
+    "C3-07",
+    "C3-08",
+    "C3-24"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-03-23",
+   "yo": "화",
+   "phase": "AI-POT",
+   "morning": [
+    "C3-09",
+    "C3-10",
+    "C3-25"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-03-24",
+   "yo": "수",
+   "phase": "AI-POT",
+   "morning": [
+    "C3-11",
+    "C3-12",
+    "C3-26"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-03-25",
+   "yo": "목",
+   "phase": "AI-POT",
+   "morning": [
+    "C3-13",
+    "C3-14",
+    "C3-27"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-03-26",
+   "yo": "금",
+   "phase": "AI-POT",
+   "morning": [
+    "C3-15",
+    "C3-16",
+    "C3-28"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-03-29",
+   "yo": "월",
+   "phase": "AI-POT",
+   "morning": [
+    "C3-17",
+    "C3-18",
+    "C3-29"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-03-30",
+   "yo": "화",
+   "phase": "AI-POT",
+   "morning": [
+    "C3-19",
+    "C3-20",
+    "C3-30"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-03-31",
+   "yo": "수",
+   "phase": "AI-POT",
+   "morning": [
+    "C4-01",
+    "C4-02",
+    "C4-25"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-04-01",
+   "yo": "목",
+   "phase": "AI-POT",
+   "morning": [
+    "C4-03",
+    "C4-04",
+    "C4-26"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-04-02",
+   "yo": "금",
+   "phase": "AI-POT",
+   "morning": [
+    "C4-05",
+    "C4-06",
+    "C4-27"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-04-05",
+   "yo": "월",
+   "phase": "AI-POT",
+   "morning": [
+    "C4-07",
+    "C4-08",
+    "C4-28"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-04-06",
+   "yo": "화",
+   "phase": "AI-POT",
+   "morning": [
+    "C4-09",
+    "C4-10",
+    "C4-29"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-04-07",
+   "yo": "수",
+   "phase": "AI-POT",
+   "morning": [
+    "C4-11",
+    "C4-12",
+    "C4-30"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-04-08",
+   "yo": "목",
+   "phase": "AI-POT",
+   "morning": [
+    "C4-13",
+    "C4-14",
+    "C4-31"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-04-09",
+   "yo": "금",
+   "phase": "AI-POT",
+   "morning": [
+    "C4-15",
+    "C4-16",
+    "C4-32"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-04-12",
+   "yo": "월",
+   "phase": "AI-POT",
+   "morning": [
+    "C4-17",
+    "C4-18",
+    "C4-33"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-04-13",
+   "yo": "화",
+   "phase": "AI-POT",
+   "morning": [],
+   "mock": "M1",
+   "note": "수업 중 모의고사 1회 40문항 풀이 (아침 AI-POT 문항 없음)"
+  },
+  {
+   "date": "2027-04-14",
+   "yo": "수",
+   "phase": "AI-POT",
+   "morning": [
+    "C4-19",
+    "C4-20",
+    "C4-34"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-04-15",
+   "yo": "목",
+   "phase": "AI-POT",
+   "morning": [
+    "C4-21",
+    "C4-22",
+    "C4-35"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-04-16",
+   "yo": "금",
+   "phase": "AI-POT",
+   "morning": [],
+   "mock": "M2",
+   "note": "수업 중 모의고사 2회 40문항 풀이 (아침 AI-POT 문항 없음)"
+  },
+  {
+   "date": "2027-04-19",
+   "yo": "월",
+   "phase": "AI-POT",
+   "morning": [
+    "C4-23",
+    "C4-24",
+    "C4-36"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-04-20",
+   "yo": "화",
+   "phase": "AI-POT",
+   "morning": [],
+   "mock": "M3",
+   "note": "수업 중 모의고사 3회 40문항 풀이 (아침 AI-POT 문항 없음)"
+  },
+  {
+   "date": "2027-04-21",
+   "yo": "수",
+   "phase": "AI-POT",
+   "morning": [
+    "C5-01",
+    "C5-02",
+    "C5-13"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-04-22",
+   "yo": "목",
+   "phase": "AI-POT",
+   "morning": [
+    "C5-03",
+    "C5-04",
+    "C5-14"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-04-23",
+   "yo": "금",
+   "phase": "AI-POT",
+   "morning": [],
+   "mock": "R1",
+   "note": "수업 중 실전 모의고사 01회 40문항 풀이 (아침 AI-POT 문항 없음)"
+  },
+  {
+   "date": "2027-04-26",
+   "yo": "월",
+   "phase": "AI-POT",
+   "morning": [
+    "C5-05",
+    "C5-06",
+    "C5-15"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-04-27",
+   "yo": "화",
+   "phase": "AI-POT",
+   "morning": [],
+   "mock": "R2",
+   "note": "수업 중 실전 모의고사 02회 40문항 풀이 (아침 AI-POT 문항 없음)"
+  },
+  {
+   "date": "2027-04-28",
+   "yo": "수",
+   "phase": "AI-POT",
+   "morning": [
+    "C5-07",
+    "C5-08",
+    "C5-16"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-04-29",
+   "yo": "목",
+   "phase": "AI-POT",
+   "morning": [],
+   "mock": "R3",
+   "note": "수업 중 실전 모의고사 03회 40문항 풀이 (아침 AI-POT 문항 없음)"
+  },
+  {
+   "date": "2027-04-30",
+   "yo": "금",
+   "phase": "AI-POT",
+   "morning": [],
+   "mock": "N1",
+   "note": "수업 중 new 실전 모의고사 01회 40문항 풀이 (아침 AI-POT 문항 없음)"
+  },
+  {
+   "date": "2027-05-03",
+   "yo": "월",
+   "phase": "AI-POT",
+   "morning": [],
+   "mock": "N2",
+   "note": "수업 중 new 실전 모의고사 02회 40문항 풀이 (아침 AI-POT 문항 없음)"
+  },
+  {
+   "date": "2027-05-04",
+   "yo": "화",
+   "phase": "AI-POT",
+   "morning": [],
+   "mock": "PA",
+   "note": "수업 중 시행처 공개문제 A형 40문항 풀이 (아침 AI-POT 문항 없음)"
+  },
+  {
+   "date": "2027-05-06",
+   "yo": "목",
+   "phase": "AI-POT",
+   "morning": [],
+   "mock": "PB",
+   "note": "수업 중 시행처 공개문제 B형 40문항 풀이 (아침 AI-POT 문항 없음)"
+  },
+  {
+   "date": "2027-05-07",
+   "yo": "금",
+   "phase": "AI-POT",
+   "morning": [
+    "C5-09",
+    "C5-10",
+    "C5-11",
+    "C5-12",
+    "C5-17"
+   ],
+   "mock": null,
+   "note": "시험 전날: 모의고사 오답 총정리 / 다음 날 5/8(토) AI-POT 시험"
+  },
+  {
+   "date": "2027-05-10",
+   "yo": "월",
+   "phase": "SQLD",
+   "morning": [
+    "S1-001",
+    "S1-002"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-05-11",
+   "yo": "화",
+   "phase": "SQLD",
+   "morning": [
+    "S1-003",
+    "S1-004"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-05-12",
+   "yo": "수",
+   "phase": "SQLD",
+   "morning": [
+    "S1-005",
+    "S1-006"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-05-14",
+   "yo": "금",
+   "phase": "SQLD",
+   "morning": [
+    "S1-007",
+    "S1-008"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-05-17",
+   "yo": "월",
+   "phase": "SQLD",
+   "morning": [
+    "S1-009",
+    "S1-010"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-05-18",
+   "yo": "화",
+   "phase": "SQLD",
+   "morning": [
+    "S1-011",
+    "S1-012"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-05-19",
+   "yo": "수",
+   "phase": "SQLD",
+   "morning": [
+    "S1-013",
+    "S1-014"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-05-20",
+   "yo": "목",
+   "phase": "SQLD",
+   "morning": [
+    "S1-015",
+    "S1-016"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-05-21",
+   "yo": "금",
+   "phase": "SQLD",
+   "morning": [
+    "S1-017",
+    "S1-018"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-05-24",
+   "yo": "월",
+   "phase": "SQLD",
+   "morning": [
+    "S1-019",
+    "S1-020"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-05-25",
+   "yo": "화",
+   "phase": "SQLD",
+   "morning": [
+    "S1-021",
+    "S1-022"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-05-26",
+   "yo": "수",
+   "phase": "SQLD",
+   "morning": [
+    "S1-023",
+    "S1-024"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-05-27",
+   "yo": "목",
+   "phase": "SQLD",
+   "morning": [
+    "S1-025",
+    "S1-026"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-05-28",
+   "yo": "금",
+   "phase": "SQLD",
+   "morning": [
+    "S1-027",
+    "S1-028"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-05-31",
+   "yo": "월",
+   "phase": "SQLD",
+   "morning": [
+    "S1-029",
+    "S1-030"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-01",
+   "yo": "화",
+   "phase": "SQLD",
+   "morning": [
+    "S1-031",
+    "S1-032"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-02",
+   "yo": "수",
+   "phase": "SQLD",
+   "morning": [
+    "S1-033",
+    "S1-034"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-03",
+   "yo": "목",
+   "phase": "SQLD",
+   "morning": [
+    "S1-035",
+    "S1-036"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-04",
+   "yo": "금",
+   "phase": "SQLD",
+   "morning": [
+    "S1-037",
+    "S1-038"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-07",
+   "yo": "월",
+   "phase": "SQLD",
+   "morning": [
+    "S1-039",
+    "S1-040"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-08",
+   "yo": "화",
+   "phase": "SQLD",
+   "morning": [
+    "S1-041",
+    "S1-042"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-09",
+   "yo": "수",
+   "phase": "SQLD",
+   "morning": [
+    "S1-043",
+    "S1-044"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-10",
+   "yo": "목",
+   "phase": "SQLD",
+   "morning": [
+    "S1-045",
+    "S1-046"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-11",
+   "yo": "금",
+   "phase": "SQLD",
+   "morning": [
+    "S1-047",
+    "S1-048"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-14",
+   "yo": "월",
+   "phase": "SQLD",
+   "morning": [
+    "S1-049",
+    "S1-050"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-15",
+   "yo": "화",
+   "phase": "SQLD",
+   "morning": [
+    "S2-001",
+    "S2-002"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-16",
+   "yo": "수",
+   "phase": "SQLD",
+   "morning": [
+    "S2-003",
+    "S2-004"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-17",
+   "yo": "목",
+   "phase": "SQLD",
+   "morning": [
+    "S2-005",
+    "S2-006"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-18",
+   "yo": "금",
+   "phase": "SQLD",
+   "morning": [
+    "S2-007",
+    "S2-008"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-21",
+   "yo": "월",
+   "phase": "SQLD",
+   "morning": [
+    "S2-009",
+    "S2-010"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-22",
+   "yo": "화",
+   "phase": "SQLD",
+   "morning": [
+    "S2-011",
+    "S2-012"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-23",
+   "yo": "수",
+   "phase": "SQLD",
+   "morning": [
+    "S2-013",
+    "S2-014"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-24",
+   "yo": "목",
+   "phase": "SQLD",
+   "morning": [
+    "S2-015",
+    "S2-016"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-25",
+   "yo": "금",
+   "phase": "SQLD",
+   "morning": [
+    "S2-017",
+    "S2-018"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-28",
+   "yo": "월",
+   "phase": "SQLD",
+   "morning": [
+    "S2-019",
+    "S2-020"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-29",
+   "yo": "화",
+   "phase": "SQLD",
+   "morning": [
+    "S2-021",
+    "S2-022"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-06-30",
+   "yo": "수",
+   "phase": "SQLD",
+   "morning": [
+    "S2-023",
+    "S2-024"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-07-01",
+   "yo": "목",
+   "phase": "SQLD",
+   "morning": [
+    "S2-025",
+    "S2-026"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-07-02",
+   "yo": "금",
+   "phase": "SQLD",
+   "morning": [
+    "S2-027",
+    "S2-028"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-07-05",
+   "yo": "월",
+   "phase": "SQLD",
+   "morning": [
+    "S2-029",
+    "S2-030"
+   ],
+   "mock": null,
+   "note": "AI-POT 재응시 대상: 오답 문항 추가 풀이"
+  },
+  {
+   "date": "2027-07-06",
+   "yo": "화",
+   "phase": "SQLD",
+   "morning": [
+    "S2-031",
+    "S2-032"
+   ],
+   "mock": null,
+   "note": "AI-POT 재응시 대상: 오답 문항 추가 풀이"
+  },
+  {
+   "date": "2027-07-07",
+   "yo": "수",
+   "phase": "SQLD",
+   "morning": [
+    "S2-033",
+    "S2-034"
+   ],
+   "mock": null,
+   "note": "AI-POT 재응시 대상: 오답 문항 추가 풀이"
+  },
+  {
+   "date": "2027-07-08",
+   "yo": "목",
+   "phase": "SQLD",
+   "morning": [
+    "S2-035",
+    "S2-036"
+   ],
+   "mock": null,
+   "note": "AI-POT 재응시 대상: 오답 문항 추가 풀이"
+  },
+  {
+   "date": "2027-07-09",
+   "yo": "금",
+   "phase": "SQLD",
+   "morning": [
+    "S2-037",
+    "S2-038"
+   ],
+   "mock": null,
+   "note": "AI-POT 7/10 재응시 대상: 오답 모의고사 (금요일 방과 후)"
+  },
+  {
+   "date": "2027-07-12",
+   "yo": "월",
+   "phase": "SQLD",
+   "morning": [
+    "S2-039",
+    "S2-040"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-07-13",
+   "yo": "화",
+   "phase": "SQLD",
+   "morning": [
+    "S2-041",
+    "S2-042"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-07-14",
+   "yo": "수",
+   "phase": "SQLD",
+   "morning": [
+    "S2-043",
+    "S2-044"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-07-15",
+   "yo": "목",
+   "phase": "SQLD",
+   "morning": [
+    "S2-045",
+    "S2-046"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-07-16",
+   "yo": "금",
+   "phase": "SQLD",
+   "morning": [
+    "S2-047",
+    "S2-048"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-07-19",
+   "yo": "월",
+   "phase": "SQLD",
+   "morning": [
+    "S2-049",
+    "S2-050"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-07-20",
+   "yo": "화",
+   "phase": "SQLD",
+   "morning": [
+    "S2-051",
+    "S2-052"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-07-21",
+   "yo": "수",
+   "phase": "SQLD",
+   "morning": [
+    "S2-053",
+    "S2-054"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-07-22",
+   "yo": "목",
+   "phase": "SQLD",
+   "morning": [
+    "S2-055",
+    "S2-056"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-07-23",
+   "yo": "금",
+   "phase": "SQLD",
+   "morning": [
+    "S2-057",
+    "S2-058"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-07-26",
+   "yo": "월",
+   "phase": "SQLD",
+   "morning": [
+    "S2-059",
+    "S2-060"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-07-27",
+   "yo": "화",
+   "phase": "SQLD",
+   "morning": [
+    "S2-061",
+    "S2-062"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-07-28",
+   "yo": "수",
+   "phase": "SQLD",
+   "morning": [
+    "S2-063",
+    "S2-064"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-07-29",
+   "yo": "목",
+   "phase": "SQLD",
+   "morning": [
+    "S2-065",
+    "S2-066"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-07-30",
+   "yo": "금",
+   "phase": "SQLD",
+   "morning": [
+    "S2-067",
+    "S2-068"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-08-02",
+   "yo": "월",
+   "phase": "SQLD",
+   "morning": [
+    "S2-069",
+    "S2-070"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-08-03",
+   "yo": "화",
+   "phase": "SQLD",
+   "morning": [
+    "S2-071",
+    "S2-072"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-08-04",
+   "yo": "수",
+   "phase": "SQLD",
+   "morning": [
+    "S2-073",
+    "S2-074"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-08-05",
+   "yo": "목",
+   "phase": "SQLD",
+   "morning": [
+    "S2-075",
+    "S2-076"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-08-06",
+   "yo": "금",
+   "phase": "SQLD",
+   "morning": [
+    "S2-077",
+    "S2-078"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-08-09",
+   "yo": "월",
+   "phase": "SQLD",
+   "morning": [
+    "S2-079",
+    "S2-080"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-08-10",
+   "yo": "화",
+   "phase": "SQLD",
+   "morning": [
+    "S2-081",
+    "S2-082"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-08-11",
+   "yo": "수",
+   "phase": "SQLD",
+   "morning": [
+    "S2-083",
+    "S2-084"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-08-12",
+   "yo": "목",
+   "phase": "SQLD",
+   "morning": [
+    "S2-085",
+    "S2-086"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-08-13",
+   "yo": "금",
+   "phase": "SQLD",
+   "morning": [
+    "S2-087",
+    "S2-088"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-08-17",
+   "yo": "화",
+   "phase": "SQLD",
+   "morning": [
+    "S2-089",
+    "S2-090"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-08-18",
+   "yo": "수",
+   "phase": "SQLD",
+   "morning": [
+    "S2-091",
+    "S2-092"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-08-19",
+   "yo": "목",
+   "phase": "SQLD",
+   "morning": [
+    "S2-093",
+    "S2-094"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-08-20",
+   "yo": "금",
+   "phase": "SQLD",
+   "morning": [
+    "S2-095",
+    "S2-096"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-08-23",
+   "yo": "월",
+   "phase": "SQLD",
+   "morning": [
+    "S2-097",
+    "S2-098"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-08-24",
+   "yo": "화",
+   "phase": "SQLD",
+   "morning": [
+    "S2-099",
+    "S2-100"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-08-25",
+   "yo": "수",
+   "phase": "SQLD",
+   "morning": [
+    "S2-101",
+    "S2-102"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-08-26",
+   "yo": "목",
+   "phase": "SQLD",
+   "morning": [
+    "S2-103",
+    "S2-104"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-08-27",
+   "yo": "금",
+   "phase": "SQLD",
+   "morning": [
+    "S2-105",
+    "S2-106"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-08-30",
+   "yo": "월",
+   "phase": "SQLD",
+   "morning": [
+    "S2-107",
+    "S2-108"
+   ],
+   "mock": null,
+   "note": ""
+  },
+  {
+   "date": "2027-08-31",
+   "yo": "화",
+   "phase": "SQLD",
+   "morning": [
+    "S2-109",
+    "S2-110"
+   ],
+   "mock": null,
+   "note": ""
+  }
+ ],
+ "unassigned": {
+  "choice": [
+   "E0-07",
+   "E0-09",
+   "E0-10",
+   "E0-13",
+   "E0-14"
+  ],
+  "short": [
+   "C1-12",
+   "C1-13",
+   "C1-14",
+   "C1-15",
+   "C2-22",
+   "C2-23",
+   "C2-24",
+   "C2-25",
+   "C2-26",
+   "C2-27",
+   "C2-28",
+   "C2-29",
+   "C2-30",
+   "C3-31",
+   "C3-32",
+   "C3-33",
+   "C3-34",
+   "C3-35",
+   "C3-36",
+   "C3-37",
+   "C3-38",
+   "C3-39",
+   "C3-40",
+   "C4-37",
+   "C4-38",
+   "C4-39",
+   "C4-40",
+   "C4-41",
+   "C4-42",
+   "C4-43",
+   "C4-44",
+   "C4-45",
+   "C4-46",
+   "C4-47",
+   "C4-48",
+   "C4-49",
+   "C4-50",
+   "C5-19",
+   "C5-20",
+   "C5-21",
+   "C5-22",
+   "C5-23",
+   "C5-24",
+   "C5-25"
+  ],
+  "sqld": [
+   "S2-111",
+   "S2-112",
+   "S2-113",
+   "S2-114",
+   "S2-115",
+   "S2-116",
+   "S2-117",
+   "S2-118",
+   "S2-119",
+   "S2-120",
+   "S2-121",
+   "S2-122",
+   "S2-123",
+   "S2-124",
+   "S2-126"
+  ]
+ }
+}
